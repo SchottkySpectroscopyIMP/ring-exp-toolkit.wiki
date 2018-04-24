@@ -52,7 +52,7 @@ harmonic number(s)      347
 ```
 Apart from the **relativistic factor**, the code also calculates the **kinetic energy** of the input ion and **spectroscopic parameters**, of which Alice thinks very nice to have.
 
-To her tuition, she wants to further test the code by telling it
+To her intuition, she wants to further test the code by telling it
 ```python
 util.set_gamma(1.2)
 ```
