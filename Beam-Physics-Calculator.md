@@ -17,7 +17,7 @@ As per suggestion, she launches an `IPython` session, and loads the script first
 ```python
 import utility as _util
 ```
-then instances the class `Utility` by providing two arguments:
+then instantiates the class `Utility` by providing two arguments:
 ```python
 util = _util.Utility(242.9, 500)
 ```
