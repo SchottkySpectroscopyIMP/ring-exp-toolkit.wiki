@@ -28,7 +28,7 @@ The first two lines are pretty standard:
 import ion_id as _iid
 iid = _iid.IID("58Ni28.lpp", 242.9, 800)
 ```
-According to the example snippet in `README.md`, Bob learns that to instance the class `IID` he needs to provide sequentially with the **name of `LISE++` file**, **center frequency in [MHz]**, and **span in [kHz]**.
+According to the example snippet in `README.md`, Bob learns that to instantiate the class `IID` he needs to provide sequentially with the **name of `LISE++` file**, **center frequency in [MHz]**, and **span in [kHz]**.
 Immediately after that, the code prints out 10 predicted ions with their locations in the Schottky spectrum.
 ```
 center frequency        242.9 MHz
