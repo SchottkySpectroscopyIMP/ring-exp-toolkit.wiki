@@ -1,3 +1,4 @@
  - [[Home]]
     - [[Beam Physics Calculator]]
     - [[Ion Identification]]
+    - [[GUI of the Ion Identification]]
